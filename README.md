@@ -2,4 +2,4 @@
 
 🔨 Indie game in progress.
 
-▶ [Play the demo](http://home.ribs.kr:3105/?from=github)
+▶ [Play the demo](https://hw-demo.ribs.kr/?from=github)
